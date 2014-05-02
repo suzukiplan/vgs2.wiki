@@ -1,3 +1,8 @@
+### (3)vgs2_getdata関数追加
+`完了（2-May-2014）`
+
+API関数にvgs2_getdata関数を入れ忘れていたので追加。（[コミット内容](https://github.com/suzukiplan/vgs2/commit/4ae8e2297dd51f859dcbe0804ab2443792274aed)）
+
 ### (2)サンプルの提供
 `未着`
 
