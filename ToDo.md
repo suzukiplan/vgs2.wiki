@@ -1,3 +1,5 @@
+以降、[Issues](https://github.com/suzukiplan/vgs2/issues)で管理することにします。
+
 ### (3)vgs2_getdata関数追加
 `完了（2-May-2014）`
 
